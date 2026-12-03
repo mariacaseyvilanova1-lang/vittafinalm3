@@ -568,3 +568,18 @@ h3 {
     .pic4 {grid-area: pic4;}
     .pic5 {grid-area: pic5;}
     .pic6 {grid-area: pic6;}
+header .foto-perfil {
+    width: 100%;
+    max-width: 350px;
+    height: auto;
+    object-fit: contain;
+    justify-self: center;
+}
+
+header h1 {
+    font-size: clamp(40px, 6vw, 90px);
+}
+
+header h2 {
+    font-size: clamp(30px, 4vw, 65px);
+}
